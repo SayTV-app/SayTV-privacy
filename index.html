@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SayTV privacy policy</title>
+<meta name="description" content="Privacy policy for the SayTV Android app.">
+<style>
+:root { color-scheme: light dark; }
+body { font: 17px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+h1 { font-size: 1.9rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin-top: 2rem; }
+li { margin: .5rem 0; }
+</style>
+</head>
+<body>
+<h1>SayTV privacy policy</h1>
+<p><strong>Effective date:</strong> December 26, 2026</p>
+<p>SayTV is an Android app that lets you control your TV from your phone over your home Wi-Fi. It works with VIZIO SmartCast TVs, and in beta with Roku, LG, Samsung, Google TV and Android TV, Sony and Amazon Fire TV. This policy explains what the app does with information. The short version: SayTV has no accounts, no ads and no analytics, and the developer receives nothing about you unless you choose to email them.</p>
+<p>SayTV is an independent app. It is not made by, endorsed by or affiliated with VIZIO, Roku, LG, Samsung, Google, Sony, Amazon or any other TV maker. Brand names are used only to say which TVs the app works with.</p>
+
+<h2>What the developer collects</h2>
+<p>Nothing automatically. SayTV does not send any information about you, your phone or your TV to the developer or to any server the developer runs. The app contains no advertising, analytics, tracking or crash-reporting tools.</p>
+
+<h2>What stays on your phone</h2>
+<p>To work, the app saves a few things in its private storage on your phone, where other apps can’t read them:</p>
+<ul>
+<li><strong>Your TVs:</strong> each TV’s name, brand and model, its address on your home network, its network hardware address (used only to turn the TV on, where the TV supports it), an identifier the TV reports about itself, such as its serial number or security certificate (used only to find the TV again if its network address changes), and the key or code the TV uses to let the app in, such as a pairing key after you enter a PIN, or the PIN you set on a Sony TV.</li>
+<li><strong>An app ID:</strong> a short code like “saytv-1a2b3c4d5e6f” that your TV uses to recognize the app. The app makes it by scrambling (one-way hashing) the ID Android gives SayTV on your phone, so it stays the same if you reinstall the app. Android’s ID itself never leaves your phone, and the code can’t be turned back into it. If Android doesn’t provide that ID, the app makes up a random code instead. The code is only ever sent to your TV. For Google TV and Android TV, the app also creates its own security certificate on your phone for the same reason.</li>
+<li><strong>A security fingerprint for each TV:</strong> the app remembers each TV’s security certificate so it can refuse a different device pretending to be your TV.</li>
+<li><strong>Your app row:</strong> the apps you picked, their order and names, and any picture you chose for one.</li>
+<li><strong>Your settings:</strong> vibration, high contrast, phone volume buttons and similar choices.</li>
+<li><strong>A copy of the TV app list and app pictures</strong>, so the app can show them quickly.</li>
+</ul>
+<p>SayTV turns off Android cloud backup and phone-to-phone transfer for this information, so it stays on this phone only.</p>
+
+<h2>What the app sends, and to whom</h2>
+<p><strong>To your TV, over your home network.</strong> When you look for TVs, the app sends standard discovery messages on your Wi-Fi and checks which devices that answer are TVs. If a saved TV stops answering, the app may run a short search of your home network to find it again, without sending your TV’s keys to the devices it finds. When you pair, press a button, type text or use a voice command, it talks directly to your TV. To turn a TV on, the app may send a standard wake-up signal on your Wi-Fi that holds only the TV’s network hardware address. When you pair, the TV may receive the app ID and a label like “SayTV on Pixel 8” (your phone’s model name), which the TV may show in its list of paired devices. Commands and any text you type or speak go only to your TV.</p>
+<p><strong>To VIZIO’s public app list.</strong> Whatever TV you use, about once a week the app downloads the current list of TV apps from the same public service VIZIO’s own app uses (VIZIO’s SmartCast servers), over an encrypted connection. The pictures for apps in that list come from VIZIO’s picture servers. These are plain downloads: the app sends nothing about you with them. Like any download, the servers can see your phone’s internet address and basic connection details. Those servers are run by VIZIO, under VIZIO’s privacy policy.</p>
+<p><strong>App pictures for other brands.</strong> For other TV brands, the app gets the list of apps from your TV itself. Their pictures come from your TV or from a web address your TV gives for them, which may be on the TV maker’s servers. Pictures from the internet are only loaded over encrypted connections; an unencrypted picture link is used only when it points at your TV itself on your home network. Apps you add from the built-in app list use VIZIO’s pictures, described above, whatever your TV. The app downloads pictures the way a web browser would, sends nothing about you with them, and keeps a copy on your phone.</p>
+<p><strong>Voice commands.</strong> SayTV never records audio itself and has no microphone permission. When you tap the mic, it opens your phone’s built-in speech recognition (usually Google’s), which turns your speech into text and hands that text back to the app. Depending on your phone and its settings, that service may send your voice over the internet to do this. SayTV never receives the audio, only the text. That speech service is run by your phone’s maker or Google, under their privacy terms. The app then sends the text to your TV, for example as a command, as text in a search box, or as a YouTube search that opens on the TV.</p>
+<p><strong>Custom app pictures.</strong> If you choose your own picture for an app, Android’s photo picker gives the app only that one picture. The app shrinks it and keeps a copy in its private storage. It is never uploaded.</p>
+
+<h2>Permissions and why the app needs them</h2>
+<ul>
+<li><strong>Internet and network access:</strong> to talk to your TV over Wi-Fi and to download the TV app list and app pictures.</li>
+<li><strong>Wi-Fi state and multicast:</strong> to find TVs of every supported brand on your home network automatically.</li>
+<li><strong>Vibrate:</strong> for the vibration you feel when you press a button. You can turn it off in Settings.</li>
+<li><strong>Keep awake:</strong> so the remote can finish sending a command without the phone sleeping partway through.</li>
+<li><strong>Run at startup:</strong> only so a sleep timer you set still goes off after your phone restarts or the app updates.</li>
+<li><strong>Exact alarms (optional):</strong> only so a sleep timer you set goes off on time. From Android 13 it is off unless you turn it on, and the timer still works without it, though it may run a little late.</li>
+</ul>
+<p>The app does not ask for your location, contacts, camera, microphone, files or phone number.</p>
+
+<h2>Quick Settings tiles and widget</h2>
+<p>The TV power and mute tiles and the home-screen widget send the same commands to your TV as the buttons in the app. They don’t collect or send anything else.</p>
+
+<h2>Experimental features</h2>
+<p>The Experimental page in Settings adds a sleep timer, a screen-off button, restart TV, TV stats and TV fun facts. These send commands to your TV or read information from it over your home Wi-Fi, and show that information only on your phone. Nothing from these features is sent anywhere else.</p>
+
+<h2>Report a problem</h2>
+<p>If you tap Report a problem in Settings, the app opens your own email app with a draft addressed to the SayTV support address. The draft holds only the app version, your Android version, your phone model and your TV’s brand and model. Nothing is sent unless you send that email yourself.</p>
+
+<h2>Selling and sharing</h2>
+<p>The developer does not sell, rent or share your information with anyone. If you email the developer, your email address and message are used only to answer you.</p>
+
+<h2>Deleting your information</h2>
+<p>Everything the app saves is on your phone. To delete it, clear SayTV’s storage in your phone’s Settings, or uninstall the app. To remove the app from your TV’s list of paired devices, use your TV’s own settings.</p>
+
+<h2>Children</h2>
+<p>SayTV is a general-audience app and is not directed at children. It does not knowingly collect personal information from anyone, including children under 13.</p>
+
+<h2>Security</h2>
+<p>Where your TV supports it, the app talks to it over an encrypted connection and checks that it is the same TV it paired with. Some TVs, such as Roku TVs, only accept unencrypted commands, so the app sends those only to the TV’s address on your home network. Pairing keys stay in the app’s private storage on your phone.</p>
+
+<h2>This web page</h2>
+<p>This page is hosted on GitHub Pages, and GitHub may log visitors’ IP addresses under GitHub’s privacy statement.</p>
+
+<h2>Changes to this policy</h2>
+<p>If the app starts handling information differently, this page will be updated and the effective date above will change.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be sent to: <strong>saytv1290@gmail.com</strong></p>
+</body>
+</html>
